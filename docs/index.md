@@ -6,10 +6,10 @@ title: "Career Research & Portfolio Plan"
 
 **Varnit Monga · IS117 · Evolving documentation record**
 
-[Research](#research-question) · [Portfolio Plan](#_2-plan-%E2%80%94-portfolio) · [Review & checks](./review.md)
+[Research](#research-question) · [Portfolio Plan](#_2-plan-%E2%80%94-portfolio) · [Review & checks](./review.md) · [Build A/B](./build-ab.md)
 
 ::: info Record status
-The research and Plan share this existing repository. Portfolio implementation and peer retries remain open where indicated below. Résumé content remains private; only its planned destinations are recorded.
+The research, Plan and [Build A/B](./build-ab.md) share this repository. The Build A/B page links the portfolio layouts and public résumé draft. The full career reflection remains private in Canvas.
 :::
 
 *Last checked: November 11, 2026. Public page. My personal reflection and eligibility details are kept privately in Canvas.*
@@ -198,3 +198,8 @@ Migrated the existing record to VitePress 1.6.4 in this same repository. Added s
 **Observed verification:** [Build and deployment run](https://github.com/vvm3-IT/is117-career-research/actions/runs/44184845945) succeeded for commit `44272a90d776128ed488f98c9c10fdd8b6519846`. The live site was opened in a browser and displayed the research, Plan, destinations, and review navigation. GitHub Pages settings were changed from branch publication to GitHub Actions and displayed “GitHub Pages source saved.” Browser inspection also found two punctuation-sensitive section anchors; this follow-up corrects those navigation links to match the generated headings.
 
 These are documentation publishing checks. They do not establish a passed portfolio story, mobile test, reviewer retry, or AI evaluation. ChatGPT prepared the VitePress configuration and workflow and inspected the publishing evidence.
+
+
+## 3. Build A/B
+
+[Open the Build A/B checkpoint](./build-ab.md) for both layouts, setup, checks, feedback and the provisional version choice.
