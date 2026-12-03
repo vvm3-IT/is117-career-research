@@ -17,7 +17,7 @@ Clone [the portfolio repository](https://github.com/vvm3-IT/is117-career-researc
 | Find the résumé and its PDF | Source check passed. Header links to résumé HTML with a PDF download. | Source check passed. Header and summary link to the same résumé. |
 | Find both profiles and all three code repositories | Source check passed. Header links point to the supplied profiles and case studies link to each repository. | Source check passed. Same profile and repository destinations. |
 
-These checks inspected HTML links, case-study anchors, and the PDF file signature. Classmate observations, including first clicks, wrong turns, profile/code opening and ability to explain the contribution, are pending. [Review request and results thread](https://github.com/vvm3-IT/is117-career-research/issues/6).
+These checks inspected HTML links, case-study anchors, and the PDF file signature. On December 3, both layout homepages, the shared case studies, and the résumé HTML loaded on GitHub Pages. The live résumé displayed its PDF download link. Signed-out external navigation, mobile and keyboard walkthroughs, and PDF text selection remain to be checked. Classmate observations, including first clicks, wrong turns, profile/code opening and ability to explain the contribution, are pending. [Review request and results thread](https://github.com/vvm3-IT/is117-career-research/issues/6#issuecomment-7389439514). Professor Williams was emailed on December 3 about arranging an alternate reviewer if needed.
 
 ## Version choice
 
