@@ -6,7 +6,7 @@ title: "Career Research & Portfolio Plan"
 
 **Varnit Monga · IS117 · Evolving documentation record**
 
-[Research](#research-question) · [Portfolio Plan](#_2-plan-%E2%80%94-portfolio) · [Review & checks](./review.md) · [Build A/B](./build-ab.md)
+[Research](#research-question) · [Portfolio Plan](#_2-plan-%E2%80%94-portfolio) · [Review & checks](./review.md) · [Build A/B](./build-ab.md) · [Improve](./improve.md)
 
 ::: info Record status
 The research, Plan and [Build A/B](./build-ab.md) share this repository. The Build A/B page links the portfolio layouts and public résumé draft. The full career reflection remains private in Canvas.
