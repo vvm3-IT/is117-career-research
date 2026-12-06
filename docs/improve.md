@@ -13,7 +13,8 @@ Chase Carty (@chaseac-cpu) was asked on December 6 to name the target role and f
 | Step | Evidence |
 |---|---|
 | Review request | [GitHub issue #7](https://github.com/vvm3-IT/is117-career-research/issues/7) |
-| First walkthrough and role swap | Awaiting Chase’s response. |
+| Chase’s first walkthrough | Awaiting Chase’s response. |
+| Reciprocal review | [My review of Chase’s portfolio](https://github.com/chaseac-cpu/ai-career-atlas/issues/6). Retry pending Chase’s update. |
 | Feedback decision and fix | Pending the walkthrough. Record the observation, decision and reason in #7 and link the commit or pull request here. |
 | Reviewer retry | Pending the fix. Record what Chase finds on the second attempt in #7 before closing it. |
 
