@@ -1,6 +1,93 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Case studies | Varnit Monga</title><link rel="stylesheet" href="style.css"></head>
-<body><a class="skip" href="#main">Skip to content</a><header><a href="a.html">Varnit Monga</a><nav aria-label="Portfolio"><a href="projects.html">Projects</a><a href="resume.html">Résumé</a><a href="https://github.com/vvm3-IT">GitHub</a><a href="https://www.linkedin.com/in/varnit-monga/">LinkedIn</a></nav></header>
-<main id="main"><h1>Project case studies</h1><article id="quiet-reps"><p class="eyebrow">Individual T-shirt storefront</p><h2>Quiet Reps</h2><p>A shopper needs to compare fit and sizes before making a choice.</p><h3>My contribution</h3><p>I chose the Quiet Reps name, promise, colors and layered presentation. AI helped research options, create the SVG artwork, implement the storefront and run checks. I reported trying keyboard size selection, the demo bag and the mobile layout.</p><h3>Solution, check and revision</h3><p>The fit-first and shop-first demos share sizing, pricing and simulated checkout. To show the total recalculating, select M and two shirts ($56), then reduce the quantity to one ($28). Seaf suggested adding that second step in <a href="https://github.com/vvm3-IT/plain-white-tee/issues/2">peer review #2</a>, so I added it to the observable check. Use Demo order history to look for the reference after reloading in the same browser. Prices, measurements and transactions are for demonstration.</p><p class="actions"><a href="https://vvm3-it.github.io/plain-white-tee/shop/?layout=b">Try the Quiet Reps storefront</a><a href="https://vvm3-it.github.io/plain-white-tee/build-ab">See both layouts and checks</a><a href="https://github.com/vvm3-IT/plain-white-tee">T-shirt repository</a><a href="https://github.com/vvm3-IT/plain-white-tee/blob/main/README.md">Read the storefront overview and setup</a></p></article>
-<article id="marketplace"><p class="eyebrow">Group project · in progress</p><h2>Campus Marketplace</h2><p><strong>I researched the student audience and recommended category and price filters.</strong></p><p>NJIT students need a way to find used essentials and see condition and pickup details before arranging an exchange.</p><h3>My contribution</h3><p>My workstream covered audience and positioning, a source-based case for category and price filters, research-first scope, and reuse of the Brand Studio style. I directed this work with AI assistance in source analysis and documentation. I worked with Chase Carty (@chaseac-cpu) and Jovan Fernandez (@Jovandon9).</p><h3>Project status</h3><p>Our team published two working demos with browsing, listing details and simulated inquiries. In Version A, filter to Calculators and a $30 budget, open the $25 Study calculator, review the proposed pickup, and save a demo inquiry. The <a href="https://vvm3-it.github.io/campus-marketplace/build.html">team’s Build record</a> reports that Codex found the same reference and price after reload in both versions. Listings and inquiries are fictional. The group project is still in progress and the Improve record tracks the outside review.</p><p class="actions"><a href="https://vvm3-it.github.io/campus-marketplace/demo-a.html">Try Campus Marketplace</a><a href="https://vvm3-it.github.io/campus-marketplace/improve.html">Review and revision record</a><a href="https://github.com/vvm3-IT/campus-marketplace">Group repository</a><a href="https://vvm3-it.github.io/campus-marketplace/">Open the current project record</a><a href="https://github.com/vvm3-IT/campus-marketplace/blob/main/docs/varnit.md">Read my contribution record</a></p></article>
-<article id="portfolio"><p class="eyebrow">Individual portfolio</p><h2>Portfolio A/B</h2><p>A recruiter needs to find project evidence, identify my role and open my résumé quickly.</p><h3>My contribution</h3><p>I supplied the Part 2 plan, project destinations and professional profile links. Codex implemented the two layouts, drafted the résumé and checked the site against the project records.</p><h3>Solution and launch decision</h3><p>Layout A puts the case studies first for recruiters. Layout B opens with the résumé summary. I kept A because both featured projects are visible immediately, with the résumé one click away.</p><h3>Peer feedback and revision</h3><p>Chase Carty could reach both case studies but couldn’t name my target role from either homepage. His <a href="https://github.com/vvm3-IT/is117-career-research/issues/7#issuecomment-7462108029">walkthrough in issue #7</a> prompted three changes: a target role directly under my name on both homepages, named case-study links in B, and a one-sentence contribution summary at the top of the Marketplace article. Codex implemented these edits and checked the source. Chase’s retry is pending.</p><h3>Live check and next step</h3><p>Open either layout and name the target role, then follow the Quiet Reps and Marketplace links. On Marketplace, find the contribution summary. Open the résumé, both profiles and all three repositories. The first walkthrough showed that a major alone left the target role unclear. Next I’ll use the same prompt with Chase to see whether the revised heading resolves that. A source-grounded AI helper and its evaluation remain planned.</p><p class="actions"><a href="https://github.com/vvm3-IT/is117-career-research">Portfolio repository</a><a href="a.html">Try Layout A</a><a href="b.html">Try Layout B</a><a href="../improve.html">Read the feedback and changes</a></p></article></main><footer><nav aria-label="Layout comparison"><a href="a.html">Layout A</a><a href="b.html">Layout B</a><a href="../build-ab.html">Build A/B record</a></nav></footer></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case studies | Varnit Monga</title>
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body class="page-projects">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="wordmark" href="a.html">
+<span aria-hidden="true">VM</span> Varnit Monga</a>
+<nav aria-label="Portfolio">
+<a href="projects.html">Projects</a>
+<a href="resume.html">Résumé</a>
+<a href="https://github.com/vvm3-IT">GitHub</a>
+<a href="https://www.linkedin.com/in/varnit-monga/">LinkedIn</a>
+</nav>
+</header>
+<main id="main">
+<div class="page-heading">
+<h1>Project case studies</h1>
+<nav class="case-nav" aria-label="Case studies">
+<a href="#quiet-reps">Quiet Reps</a>
+<a href="#marketplace">Campus Marketplace</a>
+<a href="#portfolio">Portfolio A/B</a>
+</nav>
+</div>
+<article id="quiet-reps">
+<p class="eyebrow">Individual T-shirt storefront</p>
+<h2>Quiet Reps</h2>
+<p>A shopper needs to compare fit and sizes before making a choice.</p>
+<h3>My contribution</h3>
+<p>I chose the Quiet Reps name, promise, colors and layered presentation. AI helped research options, create the SVG artwork, implement the storefront and run checks. I reported trying keyboard size selection, the demo bag and the mobile layout.</p>
+<h3>Solution, check and revision</h3>
+<p>The fit-first and shop-first demos share sizing, pricing and simulated checkout. To show the total recalculating, select M and two shirts ($56), then reduce the quantity to one ($28). Seaf suggested adding that second step in <a href="https://github.com/vvm3-IT/plain-white-tee/issues/2">peer review #2</a>, so I added it to the observable check. Use Demo order history to look for the reference after reloading in the same browser. Prices, measurements and transactions are for demonstration.</p>
+<p class="actions">
+<a href="https://vvm3-it.github.io/plain-white-tee/shop/?layout=b">Try the Quiet Reps storefront</a>
+<a href="https://vvm3-it.github.io/plain-white-tee/build-ab">See both layouts and checks</a>
+<a href="https://github.com/vvm3-IT/plain-white-tee">T-shirt repository</a>
+<a href="https://github.com/vvm3-IT/plain-white-tee/blob/main/README.md">Read the storefront overview and setup</a>
+</p>
+</article>
+<article id="marketplace">
+<p class="eyebrow">Group project · in progress</p>
+<h2>Campus Marketplace</h2>
+<p>
+<strong>I researched the student audience and recommended category and price filters.</strong>
+</p>
+<p>NJIT students need a way to find used essentials and see condition and pickup details before arranging an exchange.</p>
+<h3>My contribution</h3>
+<p>My workstream covered audience and positioning, a source-based case for category and price filters, research-first scope, and reuse of the Brand Studio style. I directed this work with AI assistance in source analysis and documentation. I worked with Chase Carty (@chaseac-cpu) and Jovan Fernandez (@Jovandon9).</p>
+<h3>Project status</h3>
+<p>Our team published two working demos with browsing, listing details and simulated inquiries. In Version A, filter to Calculators and a $30 budget, open the $25 Study calculator, review the proposed pickup, and save a demo inquiry. The <a href="https://vvm3-it.github.io/campus-marketplace/build.html">team’s Build record</a> reports that Codex found the same reference and price after reload in both versions. Listings and inquiries are fictional. The group project is still in progress and the Improve record tracks the outside review.</p>
+<p class="actions">
+<a href="https://vvm3-it.github.io/campus-marketplace/demo-a.html">Try Campus Marketplace</a>
+<a href="https://vvm3-it.github.io/campus-marketplace/improve.html">Review and revision record</a>
+<a href="https://github.com/vvm3-IT/campus-marketplace">Group repository</a>
+<a href="https://vvm3-it.github.io/campus-marketplace/">Open the current project record</a>
+<a href="https://github.com/vvm3-IT/campus-marketplace/blob/main/docs/varnit.md">Read my contribution record</a>
+</p>
+</article>
+<article id="portfolio">
+<p class="eyebrow">Individual portfolio</p>
+<h2>Portfolio A/B</h2>
+<p>A recruiter needs to find project evidence, identify my role and open my résumé quickly.</p>
+<h3>My contribution</h3>
+<p>I supplied the Part 2 plan, project destinations and professional profile links. Codex implemented the two layouts, drafted the résumé and checked the site against the project records.</p>
+<h3>Solution and launch decision</h3>
+<p>Layout A puts the case studies first for recruiters. Layout B opens with the résumé summary. I kept A because both featured projects are visible immediately, with the résumé one click away.</p>
+<h3>Peer feedback and revision</h3>
+<p>Chase Carty could reach both case studies but couldn’t name my target role from either homepage. His <a href="https://github.com/vvm3-IT/is117-career-research/issues/7#issuecomment-7462108029">walkthrough in issue #7</a> prompted three changes: a target role directly under my name on both homepages, named case-study links in B, and a one-sentence contribution summary at the top of the Marketplace article. Codex implemented these edits and checked the source. Chase’s retry is pending.</p>
+<h3>Live check and next step</h3>
+<p>Open either layout and name the target role, then follow the Quiet Reps and Marketplace links. On Marketplace, find the contribution summary. Open the résumé, both profiles and all three repositories. The first walkthrough showed that a major alone left the target role unclear. Next I’ll use the same prompt with Chase to see whether the revised heading resolves that. A source-grounded AI helper and its evaluation remain planned.</p>
+<p class="actions">
+<a href="https://github.com/vvm3-IT/is117-career-research">Portfolio repository</a>
+<a href="a.html">Try Layout A</a>
+<a href="b.html">Try Layout B</a>
+<a href="../improve.html">Read the feedback and changes</a>
+</p>
+</article>
+</main>
+<footer>
+<nav aria-label="Layout comparison">
+<a href="a.html">Layout A</a>
+<a href="b.html">Layout B</a>
+<a href="../build-ab.html">Build A/B record</a>
+<a href="../improve.html">Improve record</a>
+</nav>
+</footer>
+</body>
+</html>
